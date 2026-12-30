@@ -2,3 +2,6 @@ hello today im going to learn about git branches and also about the various type
 
 
 doing some more changes here so look at this seoncd commit 
+
+
+more new features added so its a third commit on here 
