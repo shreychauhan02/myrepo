@@ -1,0 +1,3 @@
+hello  this is the new feature added by me so pelease make sure to look at it 
+
+so this will be also added as the second commit onto the new feature so here it is 
