@@ -1,1 +1,4 @@
 hello today im going to learn about git branches and also about the various types fo branching technqiues
+
+
+doing some more changes here so look at this seoncd commit 
